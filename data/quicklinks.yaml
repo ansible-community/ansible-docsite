@@ -4,6 +4,7 @@ labels:
   users: Top links for Ansible users
   developers: Top links for developers
   maintainers: Top links for maintainers
+  collections: Top links for Ansible content
 #Quicklinks on the homepage
 ansible:
   package_docs:
@@ -48,3 +49,14 @@ maintainers:
   package_inclusion:
     label: Package inclusion requests
     url: "https://docs.ansible.com/ansible/devel/community/steering/community_steering_committee.html#collection-inclusion-requests-workflow"
+#Quicklinks for collections
+collections:
+  collection_index:
+    label: Collection index
+    url: "https://docs.ansible.com/ansible/latest/collections/index.html"
+  module_index:
+    label: Modules and plugins index
+    url: "https://docs.ansible.com/ansible/latest/collections/all_plugins.html"
+  builtin_index:
+    label: ansible-core modules and plugins
+    url: "https://docs.ansible.com/ansible/latest/collections/ansible/builtin/index.html"
