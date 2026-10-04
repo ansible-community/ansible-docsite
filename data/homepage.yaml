@@ -40,8 +40,9 @@ tab_menu:
   users: Users
   developers: Developers
   maintainers: Maintainers
-  ecosystem: Ansible ecosystem
-  contribute: Contribute to Ansible
+  collections: Collections
+  ecosystem: Ecosystem
+  contribute: Contribute!
 # Start personas band on the homepage
 get_started:
   title: Ready to start automating?
@@ -97,6 +98,30 @@ maintainers:
     grow:
       label: Explore ways to grow community
       link: "https://docs.ansible.com/ansible/latest/community/maintainers_guidelines.html#expanding-the-collection-community"
+# Start collections band on the homepage
+collections:
+  title: Ansible collections
+  intro: Ansible collections provide automation content such as playbooks, roles, modules, and plugins.
+  url: link://slug/collections
+  view: View on Galaxy
+  installation: ansible-galaxy collection install
+  spotlight:
+    first:
+      name: community.general
+      description: Get useful modules and plugins.
+      galaxy: "https://galaxy.ansible.com/ui/repo/published/community/general/"
+    second:
+      name: kubernetes.core
+      description: Manage Kubernetes clusters.
+      galaxy: "https://galaxy.ansible.com/ui/repo/published/kubernetes/core"
+    third:
+      name: theforeman.foreman
+      description: Install and manage Foreman.
+      galaxy: "https://galaxy.ansible.com/ui/repo/published/theforeman/foreman"
+    fourth:
+      name: community.aws
+      description: Deploy and manage AWS services.
+      galaxy: "https://galaxy.ansible.com/ui/repo/published/community/aws/"
 # Start bullhorn band on the homepage
 bullhorn:
   title: Grab the Bullhorn
@@ -158,10 +183,6 @@ ecosystem_page:
 community_page:
   title: Join the Ansible community
   intro: Open-source and collaboration are at the heart of the Ansible community, helping more people experience the power of automation and work better and faster together.
-# Start collections page
-collections_page:
-  title: Ansible collections
-  intro: Collections are a distribution format for Ansible content that can include playbooks, roles, modules, and plugins.
 # Start community docs archive page
 archive_page:
   title: Ansible community documentation archive

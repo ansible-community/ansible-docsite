@@ -6,25 +6,30 @@
 }
 
 .galaxy-section {
-  h3 {
-    font-size: $font-lg;
-    padding-top: 2rem;
-  }
+  display: flex;
+  flex-direction: column;
 }
 
-.galaxy-search {
+.galaxy-keywords {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 6rem;
 }
 
-.galaxy-search-right {
-    display: flex;
-    flex-direction: column;
-}
-
-.galaxy-search-left {
-    display: flex;
-    flex-direction: column;
+.galaxy-keyword {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: -0.5rem;
+  a {
+    color: $blue-anchor;
+    margin-left: 0;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+  i {
+    margin-left: 0.25rem;
+    margin-right: 0;
+  }
 }
