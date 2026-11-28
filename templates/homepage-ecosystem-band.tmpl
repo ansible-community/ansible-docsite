@@ -10,6 +10,14 @@
     </div>
     <p>{{ homepage.ecosystem.intro }}</p>
   </div>
+  <div class="ecosystem-card width-12-12 width-12-12-m">
+    <div class="ecosystem-content">
+      <h3>{{ homepage.collections.title }}</h3>
+      <p>
+        {{ homepage.collections.intro }}<span class="homepage-link"><a href="{{ homepage.collections.url }}" target="_blank">{{ homepage.labels.view_more }}</a>&ensp;<i class="fa fa-arrow-right" aria-hidden="true" /></span>
+      </p>
+    </div>
+  </div>
   {% for key, item in homepage.ecosystem.projects.items() %}
     <div class="ecosystem-card width-6-12 width-12-12-m">
       <div class="ecosystem-content">
