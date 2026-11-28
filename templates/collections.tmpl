@@ -6,17 +6,15 @@
         <h2>{{ collections.page.title }}</h2>
         <p>{{ collections.page.intro }}</p>
       </div>
-      <div class="galaxy-section">
+      <div class="collections-start">
+        <p>{{ collections.getting_started.start }}</p>
+        <a class="btn"
+           href="{{ collections.getting_started.url }}"
+           role="button">{{ collections.getting_started.text }}</a>
+      </div>
+      <div class="galaxy-search">
         <p>{{ collections.galaxy.search }}</p>
-        <div class="galaxy-keywords">
-          {%- for key, item in collections.keywords.items() %}
-            <div class="galaxy-keyword">
-              <i class="fas fa-search"></i>&ensp;<a class="btn" href="{{ item.url }}" role="button">{{
-                item.keyword
-              }}</a>
-            </div>
-          {%- endfor %}
-        </div>
+        <a class="btn" href="{{ collections.galaxy.url }}" role="button">{{ collections.galaxy.text }}</a>
       </div>
     </div>
     <!-- Start quicklinks. -->
@@ -34,5 +32,36 @@
       </div>
     </div>
     <!-- End quicklinks. -->
+    <!-- Start use cases. -->
+    {% for key, item in collections.use_cases.items() %}
+      <div class="width-12-12 width-12-12-m">
+        <div class="collections-use-case">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.intro }}</p>
+        </div>
+        {% for ckey, collection in item.collections.items() %}
+          <div class="collections-card width-6-12 width-12-12-m">
+            <div class="collections-content">
+              <h4>{{ collection.name }}</h4>
+              <p>{{ collection.about }}</p>
+              <div class="clipboard collections-clipboard">
+                <button class="btn"
+                        data-clipboard-text="{{ homepage.collections.installation }}&ensp;{{ collection.install }}">
+                  {{ homepage.collections.installation }}
+                  <br />
+                  {{ collection.install }}&ensp;<i class="fa fa-copy" aria-hidden="true" />
+                </button>
+                <div class="popup hidden">
+                  <p>{{ homepage.banner.copy_success_message }}</p>
+                </div>
+              </div>
+              <span class="homepage-link view-galaxy"><a href="{{ collection.docs }}"
+                                                         target="_blank">{{ homepage.collections.view }}</a></span>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    {% endfor %}
+    <!-- End use cases. -->
   </div>
 {% endblock content %}

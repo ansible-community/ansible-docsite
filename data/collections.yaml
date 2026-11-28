@@ -1,38 +1,95 @@
 page:
   title: Ansible collections
-  intro: Collections are a distribution format for Ansible content that can include playbooks, roles, modules, and plugins.
+  intro: Collections are distributions of Ansible content that can include playbooks, roles, modules, and plugins.
+getting_started:
+  start: Get started by learning the fundamentals of Ansible collections.
+  text: Using Ansible collections
+  url: "https://docs.ansible.com/projects/ansible/latest/collections_guide/index.html"
 galaxy:
   search: >-
-    You can also find lots of collections by searching on Ansible Galaxy.
-    Try the following keyword searches to find automation content by different use cases.
-keywords:
-  system:
-    keyword: System
-    url: "https://galaxy.ansible.com/ui/search/?keywords=system"
-  development:
-    keyword: Development
-    url: "https://galaxy.ansible.com/ui/search/?keywords=development"
-  networking:
-    keyword: Networking
-    url: "https://galaxy.ansible.com/ui/search/?keywords=networking"
+    The page is a curated list of collections.
+    You can find lots more on Ansible Galaxy.
+  text: Search Ansible Galaxy
+  url: "https://galaxy.ansible.com/ui/search/"
+install: ansible-galaxy collection install
+use_cases:
+  base:
+    title: Base collections
+    intro: A set of essential and broadly useful Ansible collections
+    collections:
+      c_general:
+        name: Community General
+        about: The Swiss knife of collections, great for a wide variety of automation use cases
+        install: community.general
+        docs: "https://docs.ansible.com/projects/ansible/latest/collections/community/general/index.html#community-general"
+      posix:
+        name: Ansible Posix
+        about: POSIX and POSIX-ish platforms
+        install: ansible.posix
+        docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/index.html#ansible-posix"
+      utils:
+        name: Ansible Utils
+        about: Utilities to ease the management, manipulation, and validation of data within a playbook
+        install: ansible.utils
+        docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/utils/index.html#ansible-utils"
+      windows:
+        name: Ansible Windows
+        about: Core Windows plugins
+        install: ansible.windows
+        docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/windows/index.html#ansible-windows"
   cloud:
-    keyword: Cloud
-    url: "https://galaxy.ansible.com/ui/search/?keywords=cloud"
+    title: Cloud
+    intro: Ansible collections for provisioning and managing cloud resources
+    collections:
+      collection_one:
+        name: Foo
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+      collection_two:
+        name: Bar
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+  network:
+    title: Network
+    intro: Ansible collections for managing network infrastructure
+    collections:
+      collection_one:
+        name: Foo
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+      collection_two:
+        name: Bar
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
   database:
-    keyword: Database
-    url: "https://galaxy.ansible.com/ui/search/?keywords=database"
-  monitoring:
-    keyword: Monitoring
-    url: "https://galaxy.ansible.com/ui/search/?keywords=monitoring"
-  packaging:
-    keyword: Packaging
-    url: "https://galaxy.ansible.com/ui/search/?keywords=packaging"
-  apb:
-    keyword: Playbook bundles
-    url: "https://galaxy.ansible.com/ui/search/?keywords=apb"
-  security:
-    keyword: Security
-    url: "https://galaxy.ansible.com/ui/search/?keywords=security"
-  web:
-    keyword: Web
-    url: "https://galaxy.ansible.com/ui/search/?keywords=web"
+    title: Databases
+    intro: Yo, I heard you like databases, dawg
+    collections:
+      collection_one:
+        name: Foo
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+      collection_two:
+        name: Bar
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+  virtualization:
+    title: Virtualization
+    intro: Ansible collections for managing hypervisors and virtual host machines
+    collections:
+      collection_one:
+        name: Foo
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+      collection_two:
+        name: Bar
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
