@@ -34,33 +34,31 @@
     <!-- End quicklinks. -->
     <!-- Start use cases. -->
     {% for key, item in collections.use_cases.items() %}
-      <div class="width-12-12 width-12-12-m">
-        <div class="collections-use-case">
-          <h3>{{ item.title }}</h3>
-          <p>{{ item.intro }}</p>
-        </div>
-        {% for ckey, collection in item.collections.items() %}
-          <div class="collections-card width-6-12 width-12-12-m">
-            <div class="collections-content">
-              <h4>{{ collection.name }}</h4>
-              <p>{{ collection.about }}</p>
-              <div class="clipboard collections-clipboard">
-                <button class="btn"
-                        data-clipboard-text="{{ homepage.collections.installation }}&ensp;{{ collection.install }}">
-                  {{ homepage.collections.installation }}
-                  <br />
-                  {{ collection.install }}&ensp;<i class="fa fa-copy" aria-hidden="true" />
-                </button>
-                <div class="popup hidden">
-                  <p>{{ homepage.banner.copy_success_message }}</p>
-                </div>
-              </div>
-              <span class="homepage-link view-galaxy"><a href="{{ collection.docs }}"
-                                                         target="_blank">{{ homepage.collections.view }}</a></span>
-            </div>
-          </div>
-        {% endfor %}
+      <div class="collections-use-case width-12-12 width-12-12-m">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.intro }}</p>
       </div>
+      {% for ckey, collection in item.collections.items() %}
+        <div class="collections-card width-6-12 width-12-12-m">
+          <div class="collections-content">
+            <h4>{{ collection.name }}</h4>
+            <p>{{ collection.about }}</p>
+            <div class="clipboard collections-clipboard">
+              <button class="btn"
+                      data-clipboard-text="{{ homepage.collections.installation }}&ensp;{{ collection.install }}">
+                {{ homepage.collections.installation }}
+                <br />
+                {{ collection.install }}&ensp;<i class="fa fa-copy" aria-hidden="true" />
+              </button>
+              <div class="popup hidden">
+                <p>{{ homepage.banner.copy_success_message }}</p>
+              </div>
+            </div>
+            <span class="homepage-link view-galaxy"><a href="{{ collection.docs }}"
+                                                       target="_blank">{{ homepage.collections.view }}</a></span>
+          </div>
+        </div>
+      {% endfor %}
     {% endfor %}
     <!-- End use cases. -->
   </div>
