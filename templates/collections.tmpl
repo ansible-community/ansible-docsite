@@ -6,15 +6,14 @@
         <h2>{{ collections.page.title }}</h2>
         <p>{{ collections.page.intro }}</p>
       </div>
-      <div class="collections-start">
-        <p>{{ collections.getting_started.start }}</p>
-        <a class="btn"
-           href="{{ collections.getting_started.url }}"
-           role="button">{{ collections.getting_started.text }}</a>
-      </div>
-      <div class="galaxy-search">
-        <p>{{ collections.galaxy.search }}</p>
-        <a class="btn" href="{{ collections.galaxy.url }}" role="button">{{ collections.galaxy.text }}</a>
+      <div class="collections-learn">
+        <p>{{ collections.getting_started.learn }}</p>
+        <div class="doc-link-row doc-link">
+          <i class="fas fa-book"></i><a class="btn"
+                                        href="{{ collections.getting_started.url }}"
+                                        role="button">{{ collections.getting_started.text }}</a>
+          <i class="fas fa-search"></i>&ensp;<a href="{{ collections.galaxy.url }}">{{ collections.galaxy.text }}</a>
+        </div>
       </div>
     </div>
     <!-- Start quicklinks. -->
@@ -44,7 +43,8 @@
             <h4>{{ collection.name }}</h4>
             <p>{{ collection.about }}</p>
             <div class="clipboard collections-clipboard">
-              <button class="btn"
+              <button type="button"
+                      class="btn"
                       data-clipboard-text="{{ homepage.collections.installation }}&ensp;{{ collection.install }}">
                 {{ homepage.collections.installation }}
                 <br />

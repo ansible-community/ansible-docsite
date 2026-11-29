@@ -2,13 +2,12 @@ page:
   title: Ansible collections
   intro: Collections are distributions of Ansible content that can include playbooks, roles, modules, and plugins.
 getting_started:
-  start: Get started by learning the fundamentals of Ansible collections.
+  learn: >-
+    Start by learning the fundamentals of using Ansible collections.
+    Explore Galaxy and find thousands of collections developed and shared by the Ansible community.
   text: Using Ansible collections
   url: "https://docs.ansible.com/projects/ansible/latest/collections_guide/index.html"
 galaxy:
-  search: >-
-    The page is a curated list of collections.
-    You can find lots more on Ansible Galaxy.
   text: Search Ansible Galaxy
   url: "https://galaxy.ansible.com/ui/search/"
 install: ansible-galaxy collection install
