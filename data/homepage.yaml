@@ -101,8 +101,14 @@ maintainers:
 # Start collections band on the homepage
 collections:
   title: Ansible collections
-  intro: Ansible collections provide automation content such as playbooks, roles, modules, and plugins.
+  intro: Unlock a wide variety of automation use cases with collections.
   url: link://slug/collections
+  alt: Ansible logo
+  main: >-
+    Ansible collections are distributions of automation content such as roles, playbooks, modules, and plugins.
+    The Ansible package includes a set of curated collections that adhere to community standards and allow you
+    to automate different tasks as well as infrastructure for cloud, AI/ML, databases, network devices, and more.
+  go_collections: Go to the Ansible collections page
   view: View on Galaxy
   installation: ansible-galaxy collection install
   spotlight:
@@ -148,7 +154,7 @@ contribute:
 # Start ecosystem band on the homepage
 ecosystem:
   title: Ansible ecosystem
-  intro: Expand automation to an unlimited set of use cases with projects in the Ansible ecosystem.
+  intro: Expand your automation and build solutions with projects in the Ansible ecosystem.
   url: link://slug/ecosystem
   projects:
     core:

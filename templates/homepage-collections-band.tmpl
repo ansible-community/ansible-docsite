@@ -2,34 +2,27 @@
      id="collections">
   <div class="section-title width-12-12 width-12-12-m">
     <div class="section-top">
-      <i class="fas fa-file-code section-icon"></i>
+      <i class="fas fa-tasks section-icon"></i>
       <h2>{{ homepage.collections.title }}</h2>
-      <div class="section-view-more">
-        <span class="homepage-link"><a href="{{ homepage.collections.url }}" target="_blank">{{ homepage.labels.view_more }}</a>&ensp;<i class="fa fa-arrow-right" aria-hidden="true" /></span>
-      </div>
     </div>
     <p>{{ homepage.collections.intro }}</p>
   </div>
-  {% for key, item in homepage.collections.spotlight.items() %}
-    <div class="collections-card width-6-12 width-12-12-m">
-      <div class="collections-content">
-        <h3>{{ item.name }}</h3>
-        <p>{{ item.description }}</p>
-        <div class="clipboard collections-clipboard">
-          <button class="btn"
-                  data-clipboard-text="{{ homepage.collections.installation }}&ensp;{{ item.name }}">
-            {{ homepage.collections.installation }}
-            <br />
-            {{ item.name }}&ensp;<i class="fa fa-copy" aria-hidden="true" />
-          </button>
-          <div class="popup hidden">
-            <p>{{ homepage.banner.copy_success_message }}</p>
-          </div>
-        </div>
-        <span class="homepage-link view-galaxy"><a href="{{ item.galaxy }}"
-                                                   target="_blank">{{ homepage.collections.view }}</a></span>
-      </div>
+  <div class="width-4-12 width-12-12-m">
+    <div class="collections-logo">
+      <img src="/images/ansible_logo_outline.svg"
+           alt="{{ homepage.collections.alt }}"
+           width="357"
+           height="302" />
     </div>
-  {% endfor %}
+  </div>
+  <div class="collections-body width-8-12 width-12-12-m">
+    <div class="collections-main">
+      <p>{{ homepage.collections.main }}</p>
+      <a class="homepage-anchor"
+         href="{{ homepage.collections.url }}"
+         role="button"
+         target="_blank">{{ homepage.collections.go_collections }}</a>
+    </div>
+  </div>
   {% include "homepage-back-to-top.tmpl" %}
 </div>
