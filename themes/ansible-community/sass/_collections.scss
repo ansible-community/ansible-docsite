@@ -22,6 +22,11 @@
   justify-content: stretch;
 }
 
+.collection-links {
+  list-style-type: none;
+  padding-left: 0;
+}
+
 .collections-content {
   display: flex;
   flex-direction: column;

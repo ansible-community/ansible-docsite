@@ -5,32 +5,34 @@
       <div class="collections-title">
         <h2>{{ collections.page.title }}</h2>
         <p>{{ collections.page.intro }}</p>
-      </div>
-      <div class="collections-learn">
-        <p>{{ collections.getting_started.learn }}</p>
-        <div class="doc-link-row doc-link">
-          <i class="fas fa-book"></i><a class="btn"
-                                        href="{{ collections.getting_started.url }}"
-                                        role="button">{{ collections.getting_started.text }}</a>
-          <i class="fas fa-search"></i>&ensp;<a href="{{ collections.galaxy.url }}">{{ collections.galaxy.text }}</a>
-        </div>
+        <p>{{ collections.page.start }}</p>
       </div>
     </div>
-    <!-- Start quicklinks. -->
     <div class="width-4-12 width-12-12-m">
       <div class="quicklinks">
-        <h2>{{ quicklinks.labels.collections }}</h2>
-        {%- for key, item in quicklinks.collections.items() %}
-          <div class="top-link">
-            <i class="fas fa-bookmark"></i><a class="btn" href="{{ item.url }}" role="button">{{
-              item.label
-            }}</a>
-          </div>
-        {%- endfor %}
+        <h2>{{ collections.page.links }}</h2>
+        <div class="top-link">
+          <ul class="collection-links">
+            <li>
+              <i class="fas fa-book"></i><a class="btn"
+                                            href="{{ collections.index.url }}"
+                                            role="button">{{ collections.index.label }}</a>
+            </li>
+            <li>
+              <i class="fas fa-book"></i><a class="btn"
+                                            href="{{ collections.learn.url }}"
+                                            role="button">{{ collections.learn.label }}</a>
+            </li>
+            <li>
+              <i class="fas fa-search"></i><a class="btn"
+                                              href="{{ collections.galaxy.url }}"
+                                              role="button">{{ collections.galaxy.label }}</a>
+            </li>
+          </ul>
+        </div>
         <hr />
       </div>
     </div>
-    <!-- End quicklinks. -->
     <!-- Start use cases. -->
     {% for key, item in collections.use_cases.items() %}
       <div class="collections-use-case width-12-12 width-12-12-m">
