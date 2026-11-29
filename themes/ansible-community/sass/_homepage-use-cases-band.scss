@@ -1,0 +1,28 @@
+.homepage-use-cases-band {
+  background-color: $white;
+}
+
+.use-cases-logo {
+  display: flex;
+  @media screen and (max-width: 992px) {
+    display: none;
+  }
+}
+
+.use-cases-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  p {
+    font-size: $font-lg;
+  }
+}
+
+.use-cases-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}

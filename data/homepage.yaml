@@ -40,7 +40,7 @@ tab_menu:
   users: Users
   developers: Developers
   maintainers: Maintainers
-  collections: Collections
+  use_cases: Use cases
   ecosystem: Ecosystem
   contribute: Contribute!
 # Start personas band on the homepage
@@ -98,6 +98,17 @@ maintainers:
     grow:
       label: Explore ways to grow community
       link: "https://docs.ansible.com/ansible/latest/community/maintainers_guidelines.html#expanding-the-collection-community"
+# Start use cases band on the homepage
+use_cases:
+  title: Automation use cases
+  intro: Ansible collections unlock a wide variety of automation use cases.
+  url: link://slug/collections
+  alt: Ansible logo
+  main: >-
+    Ansible collections are distributions of automation content such as roles, playbooks, modules, and plugins.
+    The Ansible package includes a set of curated collections that adhere to community standards and allow you
+    to automate different tasks as well as infrastructure for cloud, AI/ML, databases, network devices, and more.
+  go_use_cases: Go to the Ansible collections page
 # Start collections band on the homepage
 collections:
   title: Ansible collections
@@ -148,7 +159,7 @@ contribute:
 # Start ecosystem band on the homepage
 ecosystem:
   title: Ansible ecosystem
-  intro: Expand automation to an unlimited set of use cases with projects in the Ansible ecosystem.
+  intro: Expand your automation and build solutions with projects in the Ansible ecosystem.
   url: link://slug/ecosystem
   projects:
     core:

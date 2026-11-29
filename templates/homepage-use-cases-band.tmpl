@@ -1,0 +1,28 @@
+<div class="grid-wrapper homepage-use-cases-band full-width-band"
+     id="use-cases">
+  <div class="section-title width-12-12 width-12-12-m">
+    <div class="section-top">
+      <i class="fas fa-tasks section-icon"></i>
+      <h2>{{ homepage.use_cases.title }}</h2>
+    </div>
+    <p>{{ homepage.use_cases.intro }}</p>
+  </div>
+  <div class="width-4-12 width-12-12-m">
+    <div class="use-cases-logo">
+      <img src="/images/ansible_logo_outline.svg"
+           alt="{{ homepage.use_cases.alt }}"
+           width="357"
+           height="302" />
+    </div>
+  </div>
+  <div class="use-cases-body width-8-12 width-12-12-m">
+    <div class="use-cases-main">
+      <p>{{ homepage.use_cases.main }}</p>
+      <a class="homepage-anchor"
+         href="{{ homepage.use_cases.url }}"
+         role="button"
+         target="_blank">{{ homepage.use_cases.go_use_cases }}</a>
+    </div>
+  </div>
+  {% include "homepage-back-to-top.tmpl" %}
+</div>
