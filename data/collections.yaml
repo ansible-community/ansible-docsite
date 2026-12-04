@@ -1,53 +1,99 @@
-links:
-  collection_index:
-    label: Collection index
-    link: "https://docs.ansible.com/ansible/latest/collections/index.html"
-  module_index:
-    label: Modules and plugins index
-    link: "https://docs.ansible.com/ansible/latest/collections/all_plugins.html"
-  builtin_index:
-    label: Index of all modules and plugins contained in ansible-core
-    link: "https://docs.ansible.com/ansible/latest/collections/ansible/builtin/index.html"
-redirect: >-
-  Ansible plugins and modules are available from collections.
-  If you are looking for documentation related to a plugin or module, please try one of the following links.
-  If you were redirected to this page from an older version of the Ansible documentation, please also consider updating your bookmarks.
+page:
+  title: Ansible collections
+  intro: Collections are distributions of Ansible content that can include playbooks, roles, modules, and plugins.
+  links: Top links for collections
+  start: >-
+    Start by learning the fundamentals of using Ansible collections.
+    Explore Galaxy and find thousands of collections shared by the Ansible community.
+    Develop your own Ansible collection and publish it to Galaxy too!
+learn:
+  label: Using Ansible collections
+  url: "https://docs.ansible.com/projects/ansible/latest/collections_guide/index.html"
 galaxy:
-  title: Ansible Galaxy
-  intro: You can also find lots of collections
-  search:
-    label: by searching on Ansible Galaxy.
-    link: "https://galaxy.ansible.com/search"
-  keywords: >-
-    Use these popular search keywords to find tips and tools to automate everyday tasks, from provisioning infrastructure to deploying applications.
-  links:
-    system:
-      label: System
-      link: "https://galaxy.ansible.com/ui/search/?keywords=system"
-    development:
-      label: Development
-      link: "https://galaxy.ansible.com/ui/search/?keywords=development"
-    networking:
-      label: Networking
-      link: "https://galaxy.ansible.com/ui/search/?keywords=networking"
-    cloud:
-      label: Cloud
-      link: "https://galaxy.ansible.com/ui/search/?keywords=cloud"
-    database:
-      label: Database
-      link: "https://galaxy.ansible.com/ui/search/?keywords=database"
-    monitoring:
-      label: Monitoring
-      link: "https://galaxy.ansible.com/ui/search/?keywords=monitoring"
-    packaging:
-      label: Packaging
-      link: "https://galaxy.ansible.com/ui/search/?keywords=packaging"
-    apb:
-      label: Playbook bundles
-      link: "https://galaxy.ansible.com/ui/search/?keywords=apb"
-    security:
-      label: Security
-      link: "https://galaxy.ansible.com/ui/search/?keywords=security"
-    web:
-      label: Web
-      link: "https://galaxy.ansible.com/ui/search/?keywords=web"
+  label: Search Ansible Galaxy
+  url: "https://galaxy.ansible.com/ui/search/"
+index:
+  label: Collection index
+  url: "https://docs.ansible.com/ansible/latest/collections/index.html"
+install: ansible-galaxy collection install
+use_cases:
+  base:
+    title: Base collections
+    intro: A set of essential and broadly useful Ansible collections
+    collections:
+      c_general:
+        name: Community General
+        about: The Swiss knife of collections, great for a wide variety of automation use cases
+        install: community.general
+        docs: "https://docs.ansible.com/projects/ansible/latest/collections/community/general/index.html#community-general"
+      posix:
+        name: Ansible Posix
+        about: POSIX and POSIX-ish platforms
+        install: ansible.posix
+        docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/index.html#ansible-posix"
+      utils:
+        name: Ansible Utils
+        about: Utilities to ease the management, manipulation, and validation of data within a playbook
+        install: ansible.utils
+        docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/utils/index.html#ansible-utils"
+      windows:
+        name: Ansible Windows
+        about: Core Windows plugins
+        install: ansible.windows
+        docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/windows/index.html#ansible-windows"
+  cloud:
+    title: Cloud
+    intro: Ansible collections for provisioning and managing cloud resources
+    collections:
+      collection_one:
+        name: Foo
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+      collection_two:
+        name: Bar
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+  network:
+    title: Network
+    intro: Ansible collections for managing network infrastructure
+    collections:
+      collection_one:
+        name: Foo
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+      collection_two:
+        name: Bar
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+  database:
+    title: Databases
+    intro: Yo, I heard you like databases, dawg
+    collections:
+      collection_one:
+        name: Foo
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+      collection_two:
+        name: Bar
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+  virtualization:
+    title: Virtualization
+    intro: Ansible collections for managing hypervisors and virtual host machines
+    collections:
+      collection_one:
+        name: Foo
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
+      collection_two:
+        name: Bar
+        about: Lorem ipsum
+        install: collection.name
+        docs: "https://docs.ansible.com/"
