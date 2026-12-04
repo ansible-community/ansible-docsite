@@ -1,15 +1,15 @@
-.homepage-use-cases-band {
+.homepage-collections-band {
   background-color: $white;
 }
 
-.use-cases-logo {
+.collections-logo {
   display: flex;
   @media screen and (max-width: 992px) {
     display: none;
   }
 }
 
-.use-cases-body {
+.collections-body {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -19,7 +19,7 @@
   }
 }
 
-.use-cases-main {
+.collections-main {
     display: flex;
     flex-direction: column;
     align-items: center;

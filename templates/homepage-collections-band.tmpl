@@ -1,0 +1,28 @@
+<div class="grid-wrapper homepage-collections-band full-width-band"
+     id="collections">
+  <div class="section-title width-12-12 width-12-12-m">
+    <div class="section-top">
+      <i class="fas fa-tasks section-icon"></i>
+      <h2>{{ homepage.collections.title }}</h2>
+    </div>
+    <p>{{ homepage.collections.intro }}</p>
+  </div>
+  <div class="width-4-12 width-12-12-m">
+    <div class="collections-logo">
+      <img src="/images/ansible_logo_outline.svg"
+           alt="{{ homepage.collections.alt }}"
+           width="357"
+           height="302" />
+    </div>
+  </div>
+  <div class="collections-body width-8-12 width-12-12-m">
+    <div class="collections-main">
+      <p>{{ homepage.collections.main }}</p>
+      <a class="homepage-anchor"
+         href="{{ homepage.collections.url }}"
+         role="button"
+         target="_blank">{{ homepage.collections.go_collections }}</a>
+    </div>
+  </div>
+  {% include "homepage-back-to-top.tmpl" %}
+</div>
