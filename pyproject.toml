@@ -5,7 +5,7 @@ description = "Ansible community docsite that provides landing pages for docs.an
 requires-python = ">=3.13"
 
 [dependency-groups]
-lint = ["djlint==1.54.5"]
+lint = ["djlint==1.54.8"]
 
 [tool.djlint]
 files=["./templates/","./themes/ansible-community/templates/"]
