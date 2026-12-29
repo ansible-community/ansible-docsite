@@ -15,6 +15,9 @@ galaxy:
 index:
   label: Collection index
   url: "https://docs.ansible.com/ansible/latest/collections/index.html"
+all_plugins:
+  label: Modules and plugins index
+  url: "https://docs.ansible.com/ansible/latest/collections/all_plugins.html"
 install: ansible-galaxy collection install
 use_cases:
   base:
