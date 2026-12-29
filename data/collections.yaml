@@ -18,9 +18,13 @@ index:
 all_plugins:
   label: Modules and plugins index
   url: "https://docs.ansible.com/ansible/latest/collections/all_plugins.html"
+tab_menu:
+  title: Collection use cases
+  intro: Browse Ansible collections by infrastructure type or use case.
 install: ansible-galaxy collection install
 use_cases:
   base:
+    id: base
     title: Base collections
     intro: A set of essential and broadly useful Ansible collections
     collections:
@@ -45,6 +49,7 @@ use_cases:
         install: ansible.windows
         docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/windows/index.html#ansible-windows"
   cloud:
+    id: cloud
     title: Cloud
     intro: Ansible collections for provisioning and managing cloud resources
     collections:
@@ -59,6 +64,7 @@ use_cases:
         install: collection.name
         docs: "https://docs.ansible.com/"
   network:
+    id: network
     title: Network
     intro: Ansible collections for managing network infrastructure
     collections:
@@ -73,6 +79,7 @@ use_cases:
         install: collection.name
         docs: "https://docs.ansible.com/"
   database:
+    id: database
     title: Databases
     intro: Yo, I heard you like databases, dawg
     collections:
@@ -87,6 +94,7 @@ use_cases:
         install: collection.name
         docs: "https://docs.ansible.com/"
   virtualization:
+    id: virt
     title: Virtualization
     intro: Ansible collections for managing hypervisors and virtual host machines
     collections:

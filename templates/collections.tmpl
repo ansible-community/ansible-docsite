@@ -38,11 +38,28 @@
         <hr />
       </div>
     </div>
+    <div class="width-12-12 width-12-12-m" id="tab-menu">
+      <h3>{{ collections.tab_menu.title }}</h3>
+      <p>{{ collections.tab_menu.intro }}</p>
+      <div class="tab-menu-row">
+        {% for key, item in collections.use_cases.items() %}
+          <a class="tab-menu-anchor" href="#{{ item.id }}" role="button">
+            <i class="fas fa-tasks tab-menu-icon"></i>
+            <p>{{ item.title }}</p>
+          </a>
+        {% endfor %}
+      </div>
+    </div>
     <!-- Start use cases. -->
     {% for key, item in collections.use_cases.items() %}
-      <div class="collections-use-case width-12-12 width-12-12-m">
+      <div class="collections-use-case width-12-12 width-12-12-m"
+           id="{{ item.id }}">
         <h3>{{ item.title }}</h3>
         <p>{{ item.intro }}</p>
+        <div class="back-to-top">
+          <span class="homepage-link"><a href="#tab-menu">{{ homepage.labels.back_to_top }}</a>&ensp;<i class="fa fa-arrow-up"
+                                                                                                        aria-hidden="true" /></span>
+        </div>
       </div>
       {% for ckey, collection in item.collections.items() %}
         <div class="collections-card width-6-12 width-12-12-m">
