@@ -41,10 +41,10 @@
     <div class="width-12-12 width-12-12-m" id="tab-menu">
       <h3>{{ collections.tab_menu.title }}</h3>
       <p>{{ collections.tab_menu.intro }}</p>
-      <div class="tab-menu-row">
+      <div class="collection-menu-row">
         {% for key, item in collections.use_cases.items() %}
-          <a class="tab-menu-anchor" href="#{{ item.id }}" role="button">
-            <i class="fas fa-tasks tab-menu-icon"></i>
+          <a class="collection-menu-anchor" href="#{{ item.id }}" role="button">
+            <i class="fas fa-tasks"></i>
             <p>{{ item.title }}</p>
           </a>
         {% endfor %}
@@ -52,13 +52,11 @@
     </div>
     <!-- Start use cases. -->
     {% for key, item in collections.use_cases.items() %}
-      <div class="collections-use-case width-12-12 width-12-12-m"
+      <div class="collection-category width-12-12 width-12-12-m"
            id="{{ item.id }}">
-        <h3>{{ item.title }}</h3>
-        <p>{{ item.intro }}</p>
-        <div class="back-to-top">
-          <span class="homepage-link"><a href="#tab-menu">{{ collections.back_top }}</a>&ensp;<i class="fa fa-arrow-up"
-                                                                                                        aria-hidden="true" /></span>
+        <div class="collection-category-main">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.intro }}</p>
         </div>
       </div>
       {% for ckey, collection in item.collections.items() %}
@@ -78,11 +76,13 @@
                 <p>{{ collections.copy_success }}</p>
               </div>
             </div>
-            <span class="homepage-link view-galaxy"><a href="{{ collection.docs }}"
-                                                       target="_blank">{{ collections.view_docs }}</a></span>
+            <span class="collection-doc-link"><a href="{{ collection.docs }}"
+                                                 target="_blank">{{ collections.view_docs }}</a></span>
           </div>
         </div>
       {% endfor %}
+      <span class="collection-back-top"><a href="#tab-menu">{{ collections.back_top }}</a>&ensp;<i class="fa fa-arrow-up"
+                                                                                                   aria-hidden="true" /></span>
     {% endfor %}
     <!-- End use cases. -->
   </div>
