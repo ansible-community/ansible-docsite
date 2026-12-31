@@ -57,7 +57,7 @@
         <h3>{{ item.title }}</h3>
         <p>{{ item.intro }}</p>
         <div class="back-to-top">
-          <span class="homepage-link"><a href="#tab-menu">{{ homepage.labels.back_to_top }}</a>&ensp;<i class="fa fa-arrow-up"
+          <span class="homepage-link"><a href="#tab-menu">{{ collections.back_top }}</a>&ensp;<i class="fa fa-arrow-up"
                                                                                                         aria-hidden="true" /></span>
         </div>
       </div>
@@ -69,17 +69,17 @@
             <div class="clipboard collections-clipboard">
               <button type="button"
                       class="btn"
-                      data-clipboard-text="{{ homepage.collections.installation }}&ensp;{{ collection.install }}">
-                {{ homepage.collections.installation }}
+                      data-clipboard-text="{{ collections.install }}&ensp;{{ collection.fqcn }}">
+                {{ collections.install }}
                 <br />
-                {{ collection.install }}&ensp;<i class="fa fa-copy" aria-hidden="true" />
+                {{ collection.fqcn }}&ensp;<i class="fa fa-copy" aria-hidden="true" />
               </button>
               <div class="popup hidden">
-                <p>{{ homepage.banner.copy_success_message }}</p>
+                <p>{{ collections.copy_success }}</p>
               </div>
             </div>
             <span class="homepage-link view-galaxy"><a href="{{ collection.docs }}"
-                                                       target="_blank">{{ homepage.collections.view }}</a></span>
+                                                       target="_blank">{{ collections.view_docs }}</a></span>
           </div>
         </div>
       {% endfor %}

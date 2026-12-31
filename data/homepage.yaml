@@ -109,25 +109,6 @@ collections:
     The Ansible package includes a set of curated collections that adhere to community standards and allow you
     to automate different tasks as well as infrastructure for cloud, AI/ML, databases, network devices, and more.
   go_collections: Go to the Ansible collections page
-  view: View on Galaxy
-  installation: ansible-galaxy collection install
-  spotlight:
-    first:
-      name: community.general
-      description: Get useful modules and plugins.
-      galaxy: "https://galaxy.ansible.com/ui/repo/published/community/general/"
-    second:
-      name: kubernetes.core
-      description: Manage Kubernetes clusters.
-      galaxy: "https://galaxy.ansible.com/ui/repo/published/kubernetes/core"
-    third:
-      name: theforeman.foreman
-      description: Install and manage Foreman.
-      galaxy: "https://galaxy.ansible.com/ui/repo/published/theforeman/foreman"
-    fourth:
-      name: community.aws
-      description: Deploy and manage AWS services.
-      galaxy: "https://galaxy.ansible.com/ui/repo/published/community/aws/"
 # Start bullhorn band on the homepage
 bullhorn:
   title: Grab the Bullhorn

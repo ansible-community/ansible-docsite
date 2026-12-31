@@ -22,6 +22,9 @@ tab_menu:
   title: Collection use cases
   intro: Browse Ansible collections by infrastructure type or use case.
 install: ansible-galaxy collection install
+view_docs: View documentation
+back_top: Back to top
+copy_success: Copied
 use_cases:
   base:
     id: base
@@ -31,22 +34,22 @@ use_cases:
       c_general:
         name: Community General
         about: The Swiss knife of collections, great for a wide variety of automation use cases
-        install: community.general
+        fqcn: community.general
         docs: "https://docs.ansible.com/projects/ansible/latest/collections/community/general/index.html#community-general"
       posix:
         name: Ansible Posix
         about: POSIX and POSIX-ish platforms
-        install: ansible.posix
+        fqcn: ansible.posix
         docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/index.html#ansible-posix"
       utils:
         name: Ansible Utils
         about: Utilities to ease the management, manipulation, and validation of data within a playbook
-        install: ansible.utils
+        fqcn: ansible.utils
         docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/utils/index.html#ansible-utils"
       windows:
         name: Ansible Windows
         about: Core Windows plugins
-        install: ansible.windows
+        fqcn: ansible.windows
         docs: "https://docs.ansible.com/projects/ansible/latest/collections/ansible/windows/index.html#ansible-windows"
   cloud:
     id: cloud
@@ -56,12 +59,12 @@ use_cases:
       collection_one:
         name: Foo
         about: Lorem ipsum
-        install: collection.name
+        fqcn: collection.name
         docs: "https://docs.ansible.com/"
       collection_two:
         name: Bar
         about: Lorem ipsum
-        install: collection.name
+        fqcn: collection.name
         docs: "https://docs.ansible.com/"
   network:
     id: network
@@ -71,12 +74,12 @@ use_cases:
       collection_one:
         name: Foo
         about: Lorem ipsum
-        install: collection.name
+        fqcn: collection.name
         docs: "https://docs.ansible.com/"
       collection_two:
         name: Bar
         about: Lorem ipsum
-        install: collection.name
+        fqcn: collection.name
         docs: "https://docs.ansible.com/"
   database:
     id: database
